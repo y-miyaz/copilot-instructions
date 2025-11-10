@@ -1,0 +1,2 @@
+# このディレクトリには共通例外と例外ハンドラを配置します
+# 例: GlobalExceptionHandler.java, BusinessException.java

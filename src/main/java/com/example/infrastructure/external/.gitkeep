@@ -1,0 +1,2 @@
+# このディレクトリには外部APIクライアントを配置します
+# 例: EmailClient.java, S3Client.java

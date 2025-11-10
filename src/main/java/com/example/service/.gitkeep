@@ -1,0 +1,3 @@
+# このディレクトリにはアプリケーションサービスを配置します
+# ドメインごとにサブパッケージを作成
+# 例: user/UserApplicationService.java, circle/CircleApplicationService.java

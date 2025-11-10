@@ -1,0 +1,3 @@
+-- このディレクトリにはFlywayマイグレーションスクリプトを配置します
+-- 命名規則: Vxxx__description.sql
+-- 例: V001__create_users_table.sql, V002__create_circles_table.sql

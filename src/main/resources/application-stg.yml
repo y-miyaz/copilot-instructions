@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://stg-db-host:5432/mydb_stg
+
+logging:
+  level:
+    com.example: INFO

@@ -1,0 +1,3 @@
+# このディレクトリにはエンティティと値オブジェクトを配置します
+# ドメインごとにサブパッケージを作成
+# 例: user/User.java, user/UserId.java, user/UserName.java
